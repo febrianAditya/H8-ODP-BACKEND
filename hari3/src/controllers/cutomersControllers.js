@@ -27,6 +27,40 @@ async function getDataById(req, res) {
 }
 
 
+async function addData(req, res) {
+
+    try {
+        console.log("add data")
+    } catch (error) {
+        console.log(error)
+    }
+}
+
+
+async function editData(req, res) {
+    
+    try {
+        console.log("edit data")
+    } catch (error) {
+        console.log(error)
+    }
+}
+
+
+async function deleteData(req, res) {
+    
+    try {
+        console.log("delete data")
+    } catch (error) {
+        console.log(error)
+    }
+}
+
+
 module.exports = {
-    getAllDataCustomers
+    getAllDataCustomers,
+    getDataById,
+    addData,
+    editData,
+    deleteData
 }
